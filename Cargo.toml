@@ -1,0 +1,26 @@
+[package]
+name = "polkalines-smart-contract"
+version = "0.1.0"
+edition = "2024"
+authors = ["MikeTeddyOmondi <hi@mt0.dev>"]
+
+[dependencies]
+ink = { version = "6.0.0-beta", default-features = false }
+
+[dev-dependencies]
+ink_e2e = { version = "6.0.0-beta" }
+hex = { version = "0.4.3" }
+
+[lib]
+path = "lib.rs"
+
+[features]
+default = ["std"]
+std = [
+    "ink/std",
+]
+ink-as-dependency = []
+e2e-tests = []
+
+[package.metadata.ink-lang]
+abi = "ink"
